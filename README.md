@@ -1,253 +1,156 @@
 
-<!-- ===================================================== -->
-<!--                    HEADER                             -->
-<!-- ===================================================== -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:101B35,100:00FF88&height=190&section=header&text=Gustavo%20Faria&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Backend%20Developer%20in%20Progress&descAlignY=60&descSize=17&animation=fadeIn" />
+# Gustavo Fernandes de Faria
 
-# Olá, eu sou Gustavo Faria!
+### Desenvolvedor Backend em formação
 
-### Estudante de Programação | Desenvolvedor Backend em formação
+**Python | PostgreSQL | MySQL | Git | GitHub**
 
-**Transformando conhecimento em código, projetos e experiência prática.**
+Estudante de programação com foco em desenvolvimento Backend, construção de projetos e evolução técnica contínua.
 
 <br>
 
 <a href="https://github.com/gugugustavofaria5-jpg">
-  <img src="https://img.shields.io/badge/GitHub-gugugustavofaria5--jpg-181717?style=for-the-badge&logo=github&logoColor=white">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white">
 </a>
-
-<a href="https://www.python.org/">
-  <img src="https://img.shields.io/badge/Python-Principal%20linguagem-3776AB?style=for-the-badge&logo=python&logoColor=white">
-</a>
-
-<img src="https://img.shields.io/badge/FOCO-BACKEND-00FF88?style=for-the-badge&labelColor=101010">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
 
 </div>
 
 ---
 
-<!-- ===================================================== -->
-<!--                    SOBRE MIM                           -->
-<!-- ===================================================== -->
+## Sobre mim
 
-## `01.` Sobre mim
+Meu nome é **Gustavo Fernandes de Faria**, sou estudante de programação e tenho como principal objetivo me desenvolver na área de **Backend**.
 
-Meu nome é **Gustavo Fernandes de Faria**, sou estudante de programação e tenho como principal foco o desenvolvimento Backend.
+Minha principal linguagem de programação é Python, com uma boa base em lógica de programação e desenvolvimento de projetos práticos.
 
-Atualmente, minha principal linguagem é **Python**, na qual venho desenvolvendo uma boa base em lógica de programação e resolução de problemas.
+Concluí meus estudos iniciais de Git e GitHub e atualmente estou aprofundando meus conhecimentos em bancos de dados relacionais, especialmente PostgreSQL e MySQL.
 
-Estou constantemente colocando meus conhecimentos em prática por meio de projetos próprios, buscando compreender não apenas como escrever código, mas também como desenvolver soluções organizadas.
+Gosto de aprender desenvolvendo projetos próprios, buscando melhorar minha capacidade de resolver problemas, organizar código e compreender como aplicações funcionam.
 
-Atualmente, também estou estudando Git e GitHub para melhorar minha organização e meu fluxo de desenvolvimento.
-
-**Meu objetivo:** conquistar uma oportunidade de estágio na área de desenvolvimento Backend e começar minha trajetória profissional na tecnologia.
+Meu objetivo profissional é conquistar uma oportunidade de estágio em desenvolvimento Backend, adquirir experiência prática e continuar evoluindo tecnicamente.
 
 ---
 
-<!-- ===================================================== -->
-<!--                    JORNADA                             -->
-<!-- ===================================================== -->
+## Tecnologias e ferramentas
 
-## `02.` Minha jornada
-
-Minha evolução está organizada em etapas, priorizando a construção de uma boa base antes de avançar para tecnologias mais complexas.
-
-<div align="center">
-
-| Etapa | Tecnologia / Conhecimento | Situação |
-|:---:|---|:---:|
-| 01 | Python | 🟢 Atual |
-| 02 | Lógica de Programação | 🟢 Atual |
-| 03 | Git e GitHub | 🟢 Em aprendizado |
-| 04 | HTML e CSS | ⚪ Próximo passo |
-| 05 | JavaScript | ⚪ Próximo passo |
-| 06 | SQL | ⚪ Próximo passo |
-| 07 | Desenvolvimento Backend | 🎯 Objetivo |
-
-</div>
-
----
-
-<!-- ===================================================== -->
-<!--                 TECNOLOGIAS                            -->
-<!-- ===================================================== -->
-
-## `03.` Tecnologias e ferramentas
-
-### 🐍 Linguagem principal
+### Linguagem principal
 
 <div align="left">
-<img src="https://skillicons.dev/icons?i=python" height="50" alt="Python">
+  <img src="https://skillicons.dev/icons?i=python" height="45" alt="Python">
 </div>
 
-### 🔧 Versionamento e ferramentas
+### Versionamento
 
 <div align="left">
-<img src="https://skillicons.dev/icons?i=git,github" height="50" alt="Git e GitHub">
+  <img src="https://skillicons.dev/icons?i=git,github" height="45" alt="Git e GitHub">
 </div>
 
-### 📚 Em aprendizado / próximos estudos
+### Bancos de dados — em aprendizado
 
 <div align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,postgres" height="50" alt="HTML, CSS, JavaScript e PostgreSQL">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql" height="45" alt="PostgreSQL e MySQL">
 </div>
 
-<sub>As tecnologias desta última categoria fazem parte dos meus estudos planejados e não representam domínio profissional.</sub>
+### Próximas tecnologias
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js" height="45" alt="HTML, CSS e JavaScript">
+</div>
 
 ---
 
-<!-- ===================================================== -->
-<!--                 PROJETOS                                -->
-<!-- ===================================================== -->
+## Minha evolução
 
-## `04.` Projetos em destaque
+| Conhecimento | Situação |
+|---|---|
+| Python | Base desenvolvida e evolução contínua |
+| Lógica de programação | Base desenvolvida |
+| Git | Concluído |
+| GitHub | Concluído |
+| PostgreSQL | Em aprendizado |
+| MySQL | Em aprendizado |
+| HTML | Próximo estudo |
+| CSS | Próximo estudo |
+| JavaScript | Próximo estudo |
+| Desenvolvimento Backend | Foco profissional |
 
-Aqui estão alguns dos projetos que desenvolvi ou venho utilizando para praticar programação e aprimorar meus conhecimentos.
+---
 
-### ⭐ Projeto em destaque
+## Projetos
 
-<table>
-<tr>
-<td width="100%">
+Projetos desenvolvidos para aplicar conhecimentos, praticar lógica de programação e adquirir experiência prática.
 
-<h3>📚 Cadastro de Matérias</h3>
+### Projeto em destaque
 
-Projeto voltado ao cadastro e à organização de matérias e disciplinas.
+<details open>
+<summary><strong>Cadastro de Matérias</strong></summary>
 
-Desenvolvido como parte da minha evolução prática em programação.
+Projeto desenvolvido para cadastro e organização de matérias e disciplinas.
 
 <a href="https://github.com/gugugustavofaria5-jpg/Castra-o_de_materias">
-  <img src="https://img.shields.io/badge/ACESSAR%20PROJETO-00FF88?style=for-the-badge&logo=github&logoColor=black">
+  <img src="https://img.shields.io/badge/Visualizar%20repositório-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
-</td>
-</tr>
-</table>
+</details>
 
 ### Outros projetos
 
 | Projeto | Descrição | Linguagem |
-|:---|:---|:---:|
-| 🐍 [Jogo-da-cobra](https://github.com/gugugustavofaria5-jpg/Jogo-da-cobra) | Jogo desenvolvido para praticar lógica de programação. | Python |
-| 🧮 [Calcular-Media-Python](https://github.com/gugugustavofaria5-jpg/-Calcular-Media-Python) | Script para cálculo de médias. | Python |
-| 📊 [Classificação Numérica](https://github.com/gugugustavofaria5-jpg/Classifica-o-Num-rica) | Script para classificação numérica. | Python |
-| 📅 [Gerenciador de Diárias](https://github.com/gugugustavofaria5-jpg/gerenciador-de-diarias-python) | Aplicação para gerenciamento de diárias. | Python |
+|---|---|---|
+| [Jogo da Cobra](https://github.com/gugugustavofaria5-jpg/Jogo-da-cobra) | Jogo desenvolvido para praticar lógica de programação. | Python |
+| [Calcular Média](https://github.com/gugugustavofaria5-jpg/-Calcular-Media-Python) | Script para cálculo de médias. | Python |
+| [Classificação Numérica](https://github.com/gugugustavofaria5-jpg/Classifica-o-Num-rica) | Script para classificação numérica. | Python |
+| [Gerenciador de Diárias](https://github.com/gugugustavofaria5-jpg/gerenciador-de-diarias-python) | Aplicação para gerenciamento de diárias. | Python |
 
 ---
 
-<!-- ===================================================== -->
-<!--                 ESTUDOS                                -->
-<!-- ===================================================== -->
+## Objetivo profissional
 
-## `05.` O que estou estudando
+Busco uma oportunidade de **estágio em desenvolvimento Backend**, onde possa aplicar meus conhecimentos, colaborar com uma equipe de desenvolvimento e aprender com experiências reais do mercado.
+
+Tenho interesse especial em Python, bancos de dados relacionais e construção de aplicações Backend.
+
+---
+
+## GitHub Statistics
 
 <div align="center">
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=gugugustavofaria5-jpg&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117&locale=pt-br" alt="Estatísticas do GitHub">
 
-### 🟢 Atualmente
-
-- Python
-- Lógica de Programação
-- Git
-- GitHub
-
-</td>
-<td width="50%" valign="top">
-
-### 🔵 Próximos passos
-
-- HTML
-- CSS
-- JavaScript
-- SQL
-- Desenvolvimento Backend
-
-</td>
-</tr>
-</table>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gugugustavofaria5-jpg&layout=compact&hide_border=true&theme=transparent&title_color=58A6FF&text_color=C9D1D9&bg_color=0D1117&langs_count=6" alt="Linguagens mais utilizadas">
 
 </div>
 
 ---
 
-<!-- ===================================================== -->
-<!--                 OBJETIVO                               -->
-<!-- ===================================================== -->
-
-## `06.` Objetivo profissional
-
-Estou construindo minha base técnica para ingressar no mercado de tecnologia.
-
-Busco uma **oportunidade de estágio em desenvolvimento Backend**, onde possa aplicar meus conhecimentos, aprender com profissionais da área e transformar meus estudos em experiência prática.
-
-Meu foco é continuar evoluindo em Python, bancos de dados e desenvolvimento de aplicações.
-
----
-
-<!-- ===================================================== -->
-<!--                 ESTATÍSTICAS                           -->
-<!-- ===================================================== -->
-
-## `07.` GitHub Analytics
+## Contato
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=gugugustavofaria5-jpg&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00FF88&icon_color=00BFFF&text_color=FFFFFF&locale=pt-br" alt="Estatísticas do GitHub">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gugugustavofaria5-jpg&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00FF88&text_color=FFFFFF&langs_count=6" alt="Linguagens mais utilizadas">
-
-</div>
-
-<sub>As estatísticas são fornecidas por um serviço externo e podem apresentar indisponibilidade ou limitações de atualização.</sub>
-
----
-
-<!-- ===================================================== -->
-<!--                 CONTATO                                -->
-<!-- ===================================================== -->
-
-## `08.` Contato
-
-<div align="center">
-
-Estou aberto a conexões, oportunidades de aprendizado e contatos relacionados à tecnologia.
-
-<br>
 
 <a href="https://github.com/gugugustavofaria5-jpg">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+  <img src="https://img.shields.io/badge/GitHub-gugugustavofaria5--jpg-181717?style=for-the-badge&logo=github">
 </a>
 
 <a href="https://www.instagram.com/">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
+  <img src="https://img.shields.io/badge/Instagram-Gustavo%20Faria.7-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
 </a>
-
-<br>
-
-**Instagram:** Gustavo Faria.7
-
-**Link do Instagram:** substituir pelo endereço correto do perfil.
 
 </div>
 
----
+**Instagram:** Gustavo Faria.7
 
-<!-- ===================================================== -->
-<!--                    FOOTER                              -->
-<!-- ===================================================== -->
+**Link direto:** inserir o username correto do Instagram.
+
+---
 
 <div align="center">
 
-### `CODE • LEARN • BUILD • EVOLVE`
-
-**Estudando hoje. Desenvolvendo projetos. Construindo o futuro profissional.**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF88,50:101B35,100:050505&height=100&section=footer"/>
+**Desenvolvendo conhecimento, construindo projetos e evoluindo como profissional.**
 
 </div>
